@@ -1,0 +1,19 @@
+schema: '2.0'
+stages:
+  process_data:
+    cmd: python src/process.py
+    deps:
+    - path: data/data_anavid
+      hash: md5
+      md5: f7ccc9ef4bd9ff4b600b8a289ef464df.dir
+      size: 389840
+      nfiles: 1
+    - path: src/process.py
+      hash: md5
+      md5: 80f455d25ce536b1935c75e766a1d88e
+      size: 211
+    outs:
+    - path: data/data_processed.csv
+      hash: md5
+      md5: c3b3189dd1004d12ba797e5c5b288153
+      size: 389321
