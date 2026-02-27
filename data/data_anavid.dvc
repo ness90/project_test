@@ -1,0 +1,6 @@
+outs:
+- md5: f7ccc9ef4bd9ff4b600b8a289ef464df.dir
+  size: 389840
+  nfiles: 1
+  hash: md5
+  path: data_anavid
