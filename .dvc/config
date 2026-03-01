@@ -1,0 +1,6 @@
+[core]
+    remote = localstorage
+['remote "localremote"']
+    url = /home/ahmed-amine-ellouze/dvc-storage
+['remote "localstorage"']
+    url = /home/ahmed-amine-ellouze/dvc-storage
